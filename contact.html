@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d0f">
+  <title>Contact CR Solutions | Workforce & Site Support</title>
+  <meta name="description" content="Contact CR Solutions to discuss workforce housing, catering, sanitation, laundry and site logistics for your project.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- Global site header. The navigation becomes an accessible drawer on tablets/mobile. -->
+<header class="site-header is-dark">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="CR Solutions home">
+      <!-- High-resolution source artwork is displayed well below native size for retina clarity. -->
+      <img class="logo-dark" src="assets/images/logo-dark-420.png" srcset="assets/images/logo-dark-420.png 1x, assets/images/logo-dark-840.png 2x" width="420" height="115" alt="CR Solutions">
+      <img class="logo-light" src="assets/images/logo-light-420.png" srcset="assets/images/logo-light-420.png 1x, assets/images/logo-light-840.png 2x" width="420" height="125" alt="CR Solutions">
+    </a>
+
+    <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="data-centers.html">Data Centers</a>
+      <a href="government.html">Government</a>
+      <a href="projects.html">Prior Projects</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-dark" href="contact.html">Discuss a Project <span aria-hidden="true">→</span></a>
+    </nav>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+      <span></span>
+    </button>
+  </div>
+</header>
+<main id="main-content">
+  <!-- Full-width page hero. The photograph stays local to the project and is delivered with a 2x source for high-density screens. -->
+  <section class="page-hero page-hero--contact">
+    <div class="page-hero-media" aria-hidden="true">
+      <img src="assets/images/hero-contact-1280.jpg"
+           srcset="assets/images/hero-contact-1280.jpg 1280w, assets/images/hero-contact-2560.jpg 2560w"
+           sizes="100vw" width="1280" height="720" alt="" fetchpriority="high" decoding="async">
+    </div>
+
+    <div class="container page-hero-content">
+      <div class="page-hero-copy" data-reveal>
+        <span class="eyebrow">Contact</span>
+        <h1>Tell us what the project needs.</h1>
+        <p class="lead">Share the location, estimated workforce, timeline and services you are evaluating. We use that scope to start a practical project conversation—not a generic sales inquiry.</p>
+      </div>
+
+      <aside class="page-hero-context" data-reveal>
+        <small>Start with the scope</small>
+        <strong>Location, headcount, timeline and support requirements are the best place to begin.</strong>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section light-surface">
+    <div class="container contact-grid">
+      <div data-reveal>
+        <span class="eyebrow">CR Solutions</span>
+        <h2>Start with the scope.</h2>
+        <p class="lead">Based in Spartanburg, South Carolina and supporting projects nationwide.</p>
+
+        <div class="contact-details">
+          <div><small>Office</small><a href="tel:+18645836393">864-583-6393</a></div>
+          <div><small>Direct</small><a href="tel:+18647104400">864-710-4400</a></div>
+          <div><small>Email</small><a href="mailto:warren@ashevillehwyrental.com">warren@ashevillehwyrental.com</a></div>
+          <div><small>Contact</small><strong>Warren Clayton, President</strong></div>
+        </div>
+      </div>
+
+      <!-- Static contest form: connect to WordPress, the CRM or the approved form handler before launch. -->
+      <form class="contact-form" data-contact-form data-reveal>
+        <div class="form-grid">
+          <div class="field"><label for="name">Name *</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="company">Company / Organization *</label><input id="company" name="company" autocomplete="organization" required></div>
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="location">Project Location *</label><input id="location" name="location" required></div>
+          <div class="field"><label for="headcount">Estimated Workforce / Headcount</label><input id="headcount" name="headcount" inputmode="numeric" placeholder="e.g. 750"></div>
+          <div class="field"><label for="project-type">Project Type *</label><select id="project-type" name="project-type" required><option value="">Select one</option><option>Data Center / Commercial</option><option>Military / Government</option><option>Mega-Project Workforce Camp</option><option>Other</option></select></div>
+          <div class="field"><label for="timeline">Target Timeline</label><input id="timeline" name="timeline" placeholder="e.g. Mobilization in Q4"></div>
+          <div class="field full"><label for="services">Services Needed</label><input id="services" name="services" placeholder="Housing, catering, laundry, sanitation, power…"></div>
+          <div class="field full"><label for="message">Project Details *</label><textarea id="message" name="message" required placeholder="Tell us what you are planning, where it is located and what support is required."></textarea></div>
+          <div class="field full"><button class="btn btn-dark" type="submit">Submit Project Inquiry →</button><p class="form-status" aria-live="polite"></p></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pre-footer visual CTA: photography separates the conversion area from the global footer. -->
+  <section class="section dark cta cta-photo cta--contact">
+    <div class="container cta-grid" data-reveal>
+      <div>
+        <span class="eyebrow">Ready to Coordinate?</span>
+        <h2>Bring us the scope. We’ll help organize the moving parts.</h2>
+        <p class="lead">Housing, catering, sanitation, laundry and site infrastructure can be coordinated through one accountable project relationship.</p>
+      </div>
+      <a class="btn btn-light" href="tel:+18645836393">Call CR Solutions →</a>
+    </div>
+  </section>
+</main>
+<!-- Global footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/images/logo-light-420.png" srcset="assets/images/logo-light-420.png 1x, assets/images/logo-light-840.png 2x" width="420" height="125" alt="CR Solutions">
+        <p>Turnkey workforce housing, camp support and site logistics coordinated through one accountable partner.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Solutions</h4>
+        <a href="solutions.html#housing">Housing & Camp Support</a>
+        <a href="solutions.html#food">Catering & Daily Life</a>
+        <a href="solutions.html#infrastructure">Site Infrastructure</a>
+        <a href="solutions.html#laundry">Laundry Services</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Industries</h4>
+        <a href="data-centers.html">Data Centers</a>
+        <a href="government.html">Military & Government</a>
+        <a href="projects.html">Prior Projects</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About CR Solutions</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+18645836393">864-583-6393</a>
+        <a href="mailto:warren@ashevillehwyrental.com">Email Warren</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year></span> CR Solutions, a subsidiary of Carolina Rental Group, Inc.</span>
+      <span>Spartanburg, South Carolina · Serving projects nationwide</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
